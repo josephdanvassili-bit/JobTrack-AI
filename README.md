@@ -31,6 +31,19 @@ JobTrack AI helps students discover internship opportunities, manage application
 \- \*\*Profile Management\*\* – Manage personal and academic information.
 
 
+## 📸 Application Screenshots
+
+### Dashboard
+![JobTrack AI Dashboard](screenshots/dashboard.png)
+
+### Internship Discovery
+![Internship Listings](screenshots/internships.png)
+
+### Application Tracker
+![Application Tracker](screenshots/application-tracker.png)
+
+### AI Resume Review
+![AI Resume Review](screenshots/ai-resume-review.png)
 
 \## 🛠️ Tech Stack
 
