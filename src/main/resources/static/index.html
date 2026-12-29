@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2547F4" />
+  <title>JobTrack AI — AI-powered internship finder for college students</title>
+  <meta name="description" content="JobTrack AI matches college students with internships, tracks every application, and reviews your resume with AI." />
+  <link rel="icon" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="landing-nav" aria-label="Main">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">JT</span>
+        <span>JobTrack <em>AI</em></span>
+      </a>
+      <div class="links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="login.html">Log in</a>
+        <a href="login.html?mode=register" class="btn btn-primary btn-sm">Get started free</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>Built for students, not recruiters</span>
+        <h1>Land the internship that <mark>fits you</mark>.</h1>
+        <p class="lead">JobTrack AI reads your skills, ranks thousands of internships by how well you match, and keeps every application organized from first click to offer.</p>
+        <div class="hero-actions">
+          <a href="login.html?mode=register" class="btn btn-primary btn-lg">Create your free account</a>
+          <a href="login.html" class="btn btn-secondary btn-lg">Try the demo</a>
+        </div>
+        <p class="hero-note">Free for students with a .edu email. No credit card.</p>
+      </div>
+
+      <div class="hero-visual" aria-label="Example of matched internships">
+        <div class="preview-card">
+          <span class="logo" style="background:#2547F4" aria-hidden="true">NA</span>
+          <div class="info">
+            <strong>Software Engineering Intern</strong>
+            <div class="meta"><span>Northwind Analytics</span><span>Chicago · Hybrid</span></div>
+          </div>
+          <div class="match-ring match-high" style="--score:94" role="img" aria-label="94% match"><span>94<small>%</small></span></div>
+        </div>
+        <div class="preview-card">
+          <span class="logo" style="background:#0E9F6E" aria-hidden="true">BH</span>
+          <div class="info">
+            <strong>Data Science Intern</strong>
+            <div class="meta"><span>Brightpath Health</span><span>Remote</span></div>
+          </div>
+          <div class="match-ring match-high" style="--score:88" role="img" aria-label="88% match"><span>88<small>%</small></span></div>
+        </div>
+        <div class="preview-card">
+          <span class="logo" style="background:#F08C00" aria-hidden="true">LR</span>
+          <div class="info">
+            <strong>Frontend Developer Intern</strong>
+            <div class="meta"><span>Lumen Robotics</span><span>Austin · On-site</span></div>
+          </div>
+          <div class="match-ring match-mid" style="--score:76" role="img" aria-label="76% match"><span>76<small>%</small></span></div>
+        </div>
+        <div class="ai-callout">
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>
+          <p>Add &ldquo;Spring Boot&rdquo; to your resume — you used it in your capstone and 3 of your top matches ask for it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-title">
+        <h2>Everything your career center wishes it had time to do.</h2>
+        <p>One place to discover roles, sharpen your resume and keep your search on track.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card feature">
+          <span class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+          <h3>AI match scores</h3>
+          <p>Every posting is scored against your skills, major and preferences, so the best fits rise to the top.</p>
+        </article>
+        <article class="card feature">
+          <span class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16M15 4v16"/></svg></span>
+          <h3>Application tracker</h3>
+          <p>Drag applications from Wishlist to Offer. Never lose track of an assessment or interview again.</p>
+        </article>
+        <article class="card feature">
+          <span class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span>
+          <h3>AI resume review</h3>
+          <p>Paste your resume and get a score, missing keywords and concrete fixes tailored to the role you want.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="section-title">
+        <h2>From profile to offer in three steps.</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Build your profile</h3>
+          <p>Add your major, graduation year and the skills you already have from classes and projects.</p>
+        </div>
+        <div class="step">
+          <h3>Get matched</h3>
+          <p>Browse internships ranked by fit, save favorites and see exactly which skills you&apos;re missing.</p>
+        </div>
+        <div class="step">
+          <h3>Apply and track</h3>
+          <p>Apply in one click and manage every stage on your board, with deadlines surfaced on your dashboard.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="cta-band">
+        <div>
+          <h2>Summer 2027 applications are open now.</h2>
+          <p>Most top programs close by February. Start your search today.</p>
+        </div>
+        <a href="login.html?mode=register" class="btn btn-primary btn-lg">Start for free</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>&copy; 2026 JobTrack AI</span>
+    <span>Made for students, by students.</span>
+  </footer>
+</body>
+</html>

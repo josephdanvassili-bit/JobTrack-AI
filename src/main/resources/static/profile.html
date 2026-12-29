@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2547F4" />
+  <title>Profile — JobTrack AI</title>
+  <link rel="icon" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="profile">
+  <a href="#content" class="sr-only">Skip to content</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <div class="main">
+      <header class="topbar">
+        <a href="dashboard.html" class="brand"><span class="brand-mark" aria-hidden="true">JT</span><span>JobTrack <em>AI</em></span></a>
+        <button type="button" class="btn btn-ghost btn-icon" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false"></button>
+      </header>
+
+      <main class="content" id="content">
+        <div class="page-header">
+          <div>
+            <h1>Your profile</h1>
+            <p>Your skills and preferences power your AI match scores.</p>
+          </div>
+        </div>
+
+        <div class="profile-grid">
+          <section class="card profile-summary" id="profile-summary"></section>
+
+          <form class="card" id="profile-form" novalidate style="display:flex;flex-direction:column;gap:24px">
+            <fieldset style="border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:16px">
+              <legend style="font:700 17px var(--font-heading);margin-bottom:12px">Basic information</legend>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="fullName">Full name</label>
+                  <input class="input" id="fullName" name="fullName" required maxlength="80" />
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input class="input" id="email" name="email" type="email" required />
+                </div>
+                <div class="field">
+                  <label for="university">University</label>
+                  <input class="input" id="university" name="university" maxlength="100" />
+                </div>
+                <div class="field">
+                  <label for="major">Major</label>
+                  <input class="input" id="major" name="major" maxlength="80" />
+                </div>
+                <div class="field">
+                  <label for="graduationYear">Graduation year</label>
+                  <select class="input" id="graduationYear" name="graduationYear">
+                    <option>2027</option><option>2028</option><option>2029</option><option>2030</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="gpa">GPA (optional)</label>
+                  <input class="input" id="gpa" name="gpa" inputmode="decimal" maxlength="4" />
+                </div>
+                <div class="field full">
+                  <label for="bio">Short bio</label>
+                  <textarea class="input" id="bio" name="bio" rows="3" maxlength="300"></textarea>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset style="border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:16px">
+              <legend style="font:700 17px var(--font-heading);margin-bottom:12px">Skills &amp; preferences</legend>
+              <div class="field">
+                <label for="skill-entry">Skills</label>
+                <div class="skill-input" id="skill-box">
+                  <input id="skill-entry" placeholder="Type a skill and press Enter" maxlength="30" />
+                </div>
+              </div>
+              <div class="field">
+                <span style="font-size:13px;font-weight:600">Fields of interest</span>
+                <div class="chip-group" id="interest-group"></div>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="preferredMode">Preferred work mode</label>
+                  <select class="input" id="preferredMode" name="preferredMode">
+                    <option>Remote</option><option>Hybrid</option><option>On-site</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="location">Preferred location</label>
+                  <input class="input" id="location" name="location" maxlength="60" />
+                </div>
+              </div>
+            </fieldset>
+
+            <p class="form-error" id="profile-error" role="alert"></p>
+            <div style="display:flex;justify-content:flex-end;gap:8px">
+              <button type="button" class="btn btn-secondary" id="reset-btn">Discard changes</button>
+              <button type="submit" class="btn btn-primary" id="save-btn">Save profile</button>
+            </div>
+          </form>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/pages/profile.js"></script>
+</body>
+</html>

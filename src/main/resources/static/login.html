@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2547F4" />
+  <title>Log in — JobTrack AI</title>
+  <link rel="icon" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <aside class="auth-side">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">JT</span>
+        <span>JobTrack <em>AI</em></span>
+      </a>
+      <blockquote>
+        &ldquo;I applied to 40 places with a spreadsheet and heard back from two. With match scores I applied to 12 and got four interviews.&rdquo;
+        <cite>Priya N., Information Science, class of 2027</cite>
+      </blockquote>
+      <p class="muted">Internship season, organized.</p>
+    </aside>
+
+    <main class="auth-main">
+      <div class="auth-box">
+        <div>
+          <h1 id="auth-title">Welcome back</h1>
+          <p class="muted" id="auth-subtitle">Log in to see your matches and applications.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Account">
+          <button type="button" class="tab" role="tab" id="tab-login" aria-controls="login-form" aria-selected="true">Log in</button>
+          <button type="button" class="tab" role="tab" id="tab-register" aria-controls="register-form" aria-selected="false">Sign up</button>
+        </div>
+
+        <form class="auth-form" id="login-form" role="tabpanel" aria-labelledby="tab-login" novalidate>
+          <div class="field">
+            <label for="login-email">Email</label>
+            <input class="input" id="login-email" name="email" type="email" autocomplete="email" value="alex.rivera@riverside.edu" required />
+          </div>
+          <div class="field">
+            <label for="login-password">Password</label>
+            <input class="input" id="login-password" name="password" type="password" autocomplete="current-password" value="demo1234" required minlength="6" />
+          </div>
+          <p class="form-error" id="login-error" role="alert"></p>
+          <button type="submit" class="btn btn-primary btn-lg">Log in</button>
+        </form>
+
+        <form class="auth-form" id="register-form" role="tabpanel" aria-labelledby="tab-register" hidden novalidate>
+          <div class="field">
+            <label for="reg-name">Full name</label>
+            <input class="input" id="reg-name" name="fullName" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="reg-email">School email</label>
+            <input class="input" id="reg-email" name="email" type="email" autocomplete="email" placeholder="you@university.edu" required />
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="reg-university">University</label>
+              <input class="input" id="reg-university" name="university" required />
+            </div>
+            <div class="field">
+              <label for="reg-major">Major</label>
+              <input class="input" id="reg-major" name="major" required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="reg-password">Password</label>
+            <input class="input" id="reg-password" name="password" type="password" autocomplete="new-password" required minlength="8" />
+          </div>
+          <p class="form-error" id="register-error" role="alert"></p>
+          <button type="submit" class="btn btn-primary btn-lg">Create account</button>
+        </form>
+
+        <p class="muted" style="font-size:13px">Demo mode accepts any email and password.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/pages/login.js"></script>
+</body>
+</html>

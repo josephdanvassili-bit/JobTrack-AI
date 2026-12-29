@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2547F4" />
+  <title>AI Resume Review — JobTrack AI</title>
+  <link rel="icon" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="resume">
+  <a href="#content" class="sr-only">Skip to content</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <div class="main">
+      <header class="topbar">
+        <a href="dashboard.html" class="brand"><span class="brand-mark" aria-hidden="true">JT</span><span>JobTrack <em>AI</em></span></a>
+        <button type="button" class="btn btn-ghost btn-icon" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false"></button>
+      </header>
+
+      <main class="content" id="content">
+        <div class="page-header">
+          <div>
+            <h1>AI resume review</h1>
+            <p>Paste your resume and pick a target role. You&apos;ll get a score and specific fixes.</p>
+          </div>
+        </div>
+
+        <div class="resume-grid">
+          <form class="card" id="resume-form" style="display:flex;flex-direction:column;gap:16px">
+            <div class="field">
+              <label for="target-role">Target role</label>
+              <select class="input" id="target-role" name="targetRole">
+                <option>Software Engineering</option>
+                <option>Data Science</option>
+                <option>Product Design</option>
+                <option>Marketing</option>
+                <option>Finance</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="resume-text">Resume text</label>
+              <textarea class="input" id="resume-text" name="resumeText" rows="18" placeholder="Paste the text of your resume here…" required></textarea>
+            </div>
+            <div class="upload-row">
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <label class="btn btn-secondary btn-sm" for="resume-file">Upload .txt file</label>
+                <input type="file" id="resume-file" accept=".txt,text/plain" class="sr-only" />
+                <button type="button" class="btn btn-ghost btn-sm" id="sample-btn">Use sample resume</button>
+              </div>
+              <span class="muted" style="font-size:13px" id="word-count">0 words</span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg" id="analyze-btn">Analyze my resume</button>
+          </form>
+
+          <section class="card" id="results" aria-live="polite">
+            <div class="empty">
+              <p><strong>Your results will appear here.</strong></p>
+              <p style="margin-top:6px">We check keywords, structure, action verbs and measurable impact.</p>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/pages/resume.js"></script>
+</body>
+</html>

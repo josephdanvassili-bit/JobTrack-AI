@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2547F4" />
+  <title>Dashboard — JobTrack AI</title>
+  <link rel="icon" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="dashboard">
+  <a href="#content" class="sr-only">Skip to content</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <div class="main">
+      <header class="topbar">
+        <a href="dashboard.html" class="brand"><span class="brand-mark" aria-hidden="true">JT</span><span>JobTrack <em>AI</em></span></a>
+        <button type="button" class="btn btn-ghost btn-icon" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false"></button>
+      </header>
+
+      <main class="content" id="content">
+        <div class="page-header">
+          <div>
+            <h1 id="greeting">Welcome back</h1>
+            <p>Here&apos;s where your internship search stands today.</p>
+          </div>
+          <a href="internships.html" class="btn btn-primary">Find internships</a>
+        </div>
+
+        <section class="stats" id="stats" aria-label="Application summary">
+          <div class="skeleton" style="height:96px"></div>
+          <div class="skeleton" style="height:96px"></div>
+          <div class="skeleton" style="height:96px"></div>
+          <div class="skeleton" style="height:96px"></div>
+        </section>
+
+        <div class="dash-grid">
+          <div class="dash-col">
+            <section class="card">
+              <div class="card-header">
+                <h2>Top AI matches for you</h2>
+                <a href="internships.html">See all</a>
+              </div>
+              <div class="rec-list" id="recommendations"><div class="skeleton"></div></div>
+            </section>
+
+            <section class="card">
+              <div class="card-header">
+                <h2>Recent applications</h2>
+                <a href="tracker.html">Open tracker</a>
+              </div>
+              <div id="recent-apps"><div class="skeleton"></div></div>
+            </section>
+          </div>
+
+          <div class="dash-col">
+            <section class="card ai-tip" id="profile-tip"></section>
+
+            <section class="card">
+              <div class="card-header">
+                <h2>Upcoming deadlines</h2>
+              </div>
+              <div id="deadlines"><div class="skeleton"></div></div>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/pages/dashboard.js"></script>
+</body>
+</html>
